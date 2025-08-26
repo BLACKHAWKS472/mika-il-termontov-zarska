@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%; /* Full layar laptop/PC */
+  font-family: 'Segoe UI', sans-serif;
+  background: #fff;
+  color: #222;
+  overflow: hidden;
+}
+
+/* Header */
+.header {
+  background: #b30000;
+  color: #fff;
+  padding: 12px;
+  font-weight: bold;
+  font-size: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header span { margin-left: 8px; }
+
+/* Sidebar */
+.sidebar {
+  width: 230px;
+  background: #4da6ff;
+  padding-top
+ }
+ 
+ background: #fff;
+ font-family: Arial, sans-serif;
+ margin: 0;
+ padding: 0;
+ color: #222;
+ }
+ .header {
+ background: #b30000;
+ color: #fff;
+ padding: 12px;
+ font-weight: bold;
+ font-size: 20px;
+ }
+ .header span {
+ margin-left: 8px;
+ }
+ .section {
+ border-left: 4px solid #007bff;
+ padding: 10px 15px;
+ margin: 15px;
+ background: #f5f5f5;
+ border-radius: 6px;
+ }
+ .title {
+ font-weight: bold;
+ color: #007bff;
+ margin-bottom: 6px;
+ }
+ .row {
+ margin: 4px 0;
+ }
+ .row span {
+ font-weight: bold;
+ }
+ .payment {
+ border-left: 4px solid #000;
+ margin: 15px;
+ padding: 10px 15px;
+ border-radius: 6px;
+ background: #fafafa;
+ }
+ .app {
+ border: 1px solid #ddd;
+ padding: 8px;
+ border-radius: 6px;
+ margin: 6px 0;
+ background: #fff;
+ }
+ .footer {
+ text-align: center;
+ font-size: 12px;
+ color: #555;
+ margin: 20px 0;
+ }
+ .fixed-top-bar {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ background: #fff;
+ padding: 10px 20px;
+ border-bottom: 1px solid #ccc;
+ position: relative;
+ z-index: 10;
+ height: 62px;
+ box-sizing: border-box;
+ }
+ * {
+     box-sizing: border-box;
+   }
+   body {
+     font-family: 'Segoe UI', sans-serif;
+     background: #f9f9f9;
+     margin: 0;
+     padding: 20px;
+     color: #333;
+   }
+   h2 {
+     margin: 20px 0 15px;
+   }
+   .row-container {
+     display: grid;
+     grid-template-columns: repeat(2, 1fr); /* 2 kolom sejajar */
+     gap: 20px;
+     margin-bottom: 40px;
+   }
+   .card {
+     background: #fff;
+     border-radius: 12px;
+     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+     padding: 20px;
+     transition: transform 0.2s;
+   }
+   .card:hover {
+     transform: translateY(-3px);
+   }
+   .card img.logo {
+     width: 30px;
+     vertical-align: middle;
+     margin-right: 8px;
+   }
+   .card h3 {
+     margin: 0;
+     font-size: 18px;
+     display: flex;
+     align-items: center;
+   }
+   .info {
+     margin-top: 15px;
+     font-size: 14px;
+   }
+   .info span {
+     display: block;
+     margin: 8px 0;
+   }
+   .toggle-pin {
+     cursor: pointer;
+     margin-left: 6px;
+     display: inline-flex;
+     vertical-align: middle;
+     width: 18px;
+     height: 18px;
+   }
+   .toggle-pin svg {
+     width: 100%;
+     height: 100%;
+     stroke: #007bff;
+   }
+   .balance {
+     font-weight: bold;
+     color: green;
+   }
+   .bank-card {
+     text-align: center;
+   }
+   .bank-card img {
+     width: 50px;
+     display: block;
+     margin: 0 auto 10px;
+   }
+   * { box-sizing: border-box; margin:0; padding:0; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f5f7fb;
+      color: #222;
+      padding: 20px;
+    }
+   
+    /* Top Filters */
+    .filters {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    .filters label { font-size: 14px; }
+    .filters input[type="checkbox"] { margin-right: 5px; }
+    .filters button {
+      background: #007bff; color: #fff;
+      border: none; padding: 6px 15px;
+      border-radius: 4px; cursor: pointer;
+    }
+    .filters button:hover { background: #0062cc; }
+    .filters .ad {
+      margin-left: auto;
+      font-size: 14px;
+      background: #e9ffe9;
+      padding: 6px 12px;
+      border-radius: 4px;
+      border: 1px solid #b2ffb2;
+    }
+   
+    /* Cards */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+      gap: 15px; margin-bottom: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card h3 { margin-bottom: 10px; font-size: 16px; font-weight: bold; }
+    .card .big { font-size: 22px; font-weight: bold; margin-bottom: 5px; }
+    .card p { font-size: 14px; color: #555; }
+   
+    /* Countries */
+    .countries {
+      display: flex; gap: 10px;
+      overflow-x: auto;
+      padding: 10px 0; margin-bottom: 20px;
+    }
+    .country {
+      display: flex; align-items: center;
+      background: #fff; border-radius: 6px;
+      padding: 6px 12px; font-size: 14px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    .country img { width: 20px; height: 14px; margin-right: 6px; }
+   
+    /* Map */
+    #map {
+      height: 400px;
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+/* Animations */
+.fade-in { animation: fadeIn 0.4s ease forwards; }
+@keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+.slide-in { animation: slideIn 0.4s ease forwards; }
+@keyframes slideIn { from {opacity:0; transform:translateX(20px);} to {opacity:1; transform:translateX(0);} }
+
+/* Login Page */
+#login-page { display:flex; justify-content:center; align-items:center; height:100vh; }
+.login-form { background:#f0f0f0; padding:30px; border-radius:6px; width:350px; box-shadow:0 0 10px rgba(0,0,0,0.3); animation:fadeIn 0.4s ease; }
+.login-form h1 { text-align:center; margin-bottom:20px; }
+.login-form input { width:100%; padding:10px; margin:10px 0; background:#fff; border:1px solid #ccc; border-radius:4px; color:#121212; }
+.login-form button { width:100%; padding:10px; background:#007bff; border:none; border-radius:4px; color:white; cursor:pointer; animation:pulse 2s infinite; }
+.login-form button:hover { background:#2196f3; box-shadow:0 0 8px #2196f3; }
+@keyframes pulse { 0%{box-shadow:0 0 0px #007bff;} 50%{box-shadow:0 0 10px #007bff;} 100%{box-shadow:0 0 0px #007bff;} }
+
+/* Panel Layout */
+#panel { display:none; height:100vh; }
+.sidebar { width:230px; background:#4da6ff; padding-top:20px; flex-shrink:0; transition:width 0.3s ease; overflow:hidden; }
+.sidebar.collapsed { width:60px; }
+.sidebar ul { list-style:none; padding:0; }
+.sidebar li { padding:12px 20px; display:flex; align-items:center; cursor:pointer; transition:background 0.3s; }
+.sidebar li:hover { background:#3399ff; }
+.sidebar svg { width:20px; height:20px; margin-right:10px; fill:#fff; flex-shrink:0; }
+.sidebar.collapsed svg { margin:0 auto; }
+.sidebar.collapsed span { display:none; }
+
+.header { background:#e0e0e0; height:50px; display:flex; justify-content:space-between; align-items:center; padding:0 15px; color:#121212; }
+.main-content { padding:20px; flex-grow:1; overflow-y:auto; background:#ffffff; }
+
+/* Cards */
+.card-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:15px; margin-bottom:20px; }
+.card { background:#e0f0ff; padding:15px; border-radius:5px; text-align:center; }
+.card h2 { margin:10px 0 0; }
+
+/* Tables */
+table { width:100%; border-collapse:collapse; background:#f0f8ff; }
+th, td { padding:10px; text-align:left; }
+th { background:#4da6ff; color:#fff; }
+tr:nth-child(even){ background:#e6f2ff; }
+tr:hover{ background:#cce6ff; }
+
+/* Toast */
+.toast { position:fixed; right:20px; top:20px; background:#333; padding:10px 20px; border-radius:4px; opacity:0; transform:translateX(100%); transition:all 0.4s ease; color:#fff; }
+.toast.show { opacity:1; transform:translateX(0); }
+
+/* Stealth Toggle */
+.stealth-status { font-weight:bold; margin-left:10px; }
+</style>
+</head>
+<body>
+
+<!-- Login -->
+<div id="login-page">
+    <div class="login-form">
+        <h1>LummaC2</h1>
+        <input type="text" placeholder="имя пользователя" id="username">
+        <input type="password" placeholder="пароль" id="password">
+        <button onclick="login()">авторизоваться</button>
+    </div>
+</div>
+
+<!-- Panel -->
+<div id="panel" style="display:flex; flex-direction:column;">
+    <div class="header">
+        <div>
+            <button onclick="toggleSidebar()">☰</button>
+            <span>LummaC2</span>
+            <span class="stealth-status" id="stealth-status">неактивный</span>
+            <button id="stealth-toggle" style="margin-left:10px;">
+        </div>
+        <button onclick="logout()">Выход из системы</button>
+    </div>
+    <div style="display:flex; flex-grow:1;">
+        <div class="sidebar" id="sidebar">
+         <img src="https://a.top4top.io/p_3524avsb90.png" width="200">
+            <ul>
+                <li onclick="loadPage('dashboard')"><svg viewBox="0 0 24 24"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8v-10h-8v10zm0-18v6h8V3h-8z"/></svg><span>Панель управления</span></li><hr>
+                <li onclick="loadPage('logs')"><svg viewBox="0 0 24 24"><path d="M3 6h18v2H3V6zm0 4h18v2H3v-2zm0 4h18v2H3v-2z"/></svg><span>Журналы</span></li><hr>
+                <li onclick="loadPage('wallets')"><svg viewBox="0 0 24 24"><path d="M21 7H3V5h18v2zm0 2H3v10h18V9z"/></svg><span>электронные кошельки</span></li><hr>
+                <li onclick="loadPage('files')"><svg viewBox="0 0 24 24"><path d="M14 2H6v20h12V8l-4-6z"/></svg><span>файлы</span></li><hr>
+                <li onclick="loadPage('search')"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27a6.48 6.48 0 0 0 1.48-5.34C15.37 5.59 12.28 3 8.5 3S1.63 5.59 1.09 8.39c-.54 2.8 1.03 5.39 3.65 6.33a6.5 6.5 0 0 0 5.34-1.48l.27.28v.79l5 5 1.5-1.5-5-5z"/></svg><span>поиск</span></li><hr>
+                <li onclick="loadPage('settings')"><svg viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.06-.94l2.03-1.58a.5.5 0 0 0 .11-.64l-1.91-3.32a.5.5 0 0 0-.61-.22l-2.39.96a7.05 7.05 0 0 0-1.62-.94l-.36-2.54A.5.5 0 0 0 14.4 2h-4.8a.5.5 0 0 0-.5.42l-.36 2.54c-.59.23-1.14.54-1.62.94l-2.39-.96a.5.5 0 0 0-.61.22L2.8 8.84a.5.5 0 0 0 .11.64l2.03 1.58c-.04.31-.06.63-.06.94s.02.63.06.94l-2.03 1.58a.5.5 0 0 0-.11.64l1.91 3.32c.14.24.42.33.68.22l2.39-.96c.48.4 1.03.71 1.62.94l.36 2.54c.05.26.26.42.5.42h4.8c.24 0 .45-.16.5-.42l.36-2.54c.59-.23 1.14-.54 1.62-.94l2.39.96c.26.11.54.02.68-.22l1.91-3.32a.5.5 0 0 0-.11-.64l-2.03-1.58z"/></svg><span>настройки</span></li><hr>
+                <li onclick="loadPage('builder')"><svg viewBox="0 0 24 24"><path d="M22 2l-1.41 1.41-2.83-2.83L19.17 0H22v2zm-7.66 2.34l7.32 7.32-12.02 12.02L2.32 16.34l12.02-12z"/></svg><span>строитель</span></li><hr>
+            </ul>
+        </div>
+        <div class="main-content fade-in slide-in" id="main-content"></div>
+
+    </div>
+</div>
+
+<div class="toast" id="toast">This is a toast notification</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+
+countries.forEach(c => {
+  L.circleMarker([c.lat, c.lon], {
+    radius: 8,
+    color: "#007bff",
+    fillColor: "#007bff",
+    fillOpacity: 0.6
+  }).addTo(map)
+    .bindPopup(`<b>${c.name}</b><br>Logs: ${c.count}`);
+});
+let loggedIn=false;
+
+function showToast(msg){
+    const toast=document.getElementById('toast');
+    toast.innerText=msg;
+    toast.classList.add('show');
+    setTimeout(()=>toast.classList.remove('show'),3000);
+}
+
+function login(){
+    document.getElementById('login-page').style.display='none';
+    document.getElementById('panel').style.display='flex';
+    loggedIn=true;
+    loadPage('dashboard');
+
+    // Icon HP muncul setelah 5 detik
+    setTimeout(()=>{
+        const content=document.getElementById('main-content');
+        const hpIcon = document.createElement('div');
+        hpIcon.style.display='flex';
+        hpIcon.style.alignItems='center';
+        hpIcon.style.marginBottom='15px';
+        hpIcon.innerHTML=`<svg viewBox="0 0 24 24" width="30" height="30" fill="#4da6ff" style="margin-right:10px;">
+        <path d="M17 1H7a2 2 0 0 0-2 2v18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2zm0 18H7V5h10v14z"/>
+        <circle cx="12" cy="20" r="1"/></svg>
+        <span style="font-weight:bold;color:#121212;">Galaxy A71 SIM</span>`;
+        content.prepend(hpIcon);
+        showToast('Device connected!');
+    },5000);
+}
+
+function logout(){
+    document.getElementById('panel').style.display='none';
+    document.getElementById('login-page').style.display='flex';
+    loggedIn=false;
+}
+
+function toggleSidebar(){ document.getElementById('sidebar').classList.toggle('collapsed'); }
+
+function loadPage(page){
+    const content=document.getElementById('main-content');
+    content.classList.remove('slide-in','fade-in');
+    content.innerHTML='';
+    setTimeout(()=>{
+        content.classList.add('slide-in','fade-in');
+        if(page==='dashboard'){ loadDashboard(content); }
+        else if(page==='logs'){ loadLogs(content); }
+        else if(page==='wallets'){ loadWallets(content); }
+        else if(page==='files'){ loadFiles(content); }
+        else if(page==='search'){ loadSearch(content); }
+        else if(page==='settings'){ loadSettings(content); }
+        else if(page==='builder'){ loadBuilder(content); }
+    },200);
+}
+
+// Page loaders
+function loadDashboard(content){
+    content.innerHTML=`
+     
+     <!-- Filters -->
+     <div class="filters">
+     <label><input type="checkbox"> Без пустышек</label>
+     <label><input type="checkbox"> Без дублей</label>
+     <button>Применить</button>
+     <div class="ad">Your ad could be here – @lummanowork</div>
+     </div>
+     
+     <!-- Top Cards -->
+     <div class="cards">
+     <div class="card">
+     <h3>Логов</h3>
+     <div class="big">16</div>
+     </div>
+     <div class="card">
+     <h3>Криптовалютных логов</h3>
+     <div class="big">1</div>
+     </div>
+     <div class="card">
+     <h3>Соседей</h3>
+     <div class="big">8</div>
+     </div>
+     <div class="card">
+     <h3>Качество трафика</h3>
+     <div class="big">97%</div>
+     <p style="color:green;">Отличное</p>
+     </div>
+     <div class="card">
+     <h3>CPA</h3>
+     <div class="big">6.25%</div>
+     <p>Кошельков к обычным логам</p>
+     </div>
+     <div class="card">
+     <h3>Диаграмма</h3>
+     <canvas id="pieChart" width="100" height="100"></canvas>
+     </div>
+     </div>
+     
+     <!-- Countries -->
+     <div class="countries">
+     <div class="country"><img src="https://flagcdn.com/w20/in.png"> IN (6)</div>
+     <div class="country"><img src="https://flagcdn.com/w20/my.png"> MY (2)</div>
+     <div class="country"><img src="https://flagcdn.com/w20/bj.png"> BJ (1)</div>
+     <div class="country"><img src="https://flagcdn.com/w20/de.png"> DE (1)</div>
+     <div class="country"><img src="https://flagcdn.com/w20/it.png"> IT (1)</div>
+     <div class="country"><img src="https://flagcdn.com/w20/nz.png"> NZ (1)</div>
+     <div class="country"><img src="https://flagcdn.com/w20/pg.png"> PG (1)</div>
+     <div class="country"><img src="https://flagcdn.com/w20/ph.png"> PH (1)</div>
+     <div class="country"><img src="https://flagcdn.com/w20/pk.png"> PK (1)</div>
+     <div class="country"><img src="https://flagcdn.com/w20/tr.png"> TR (1)</div>
+     </div>
+     
+     <!-- Map -->
+     <div id="map"></div>
+     
+    `;
+    const ctx=document.getElementById('chart').getContext('2d');
+    new Chart(ctx,{
+        type:'line',
+        data:{ labels:['Mon','Tue','Wed','Thu','Fri'], datasets:[{ label:'Activity', data:[0,0,0,0,0], borderColor:'#00ff00', fill:false }] },
+        options:{ scales:{ y:{ beginAtZero:true } } }
+    });
+}
+
+function loadLogs(content){ content.innerHTML=`<h2>Журналы</h2><table><tr><p><div class="status-box">
+<div class="status-box">
+<img src="https://img.icons8.com/ios-filled/50/fa314a/hacker.png" 
+alt="Hacked Icon" style="width:32px;height:32px;vertical-align:middle;margin-right:8px;">
+ЦЕЛЬ ВЗЛОМАННА
+</div>
+
+  <div class="section">
+  <div class="title">Informasi Perangkat</div>
+  <div class="row"><span>OS:</span> Android 12</div>
+  <div class="row"><span>Model:</span> Oppo A17</div>
+  <div class="row"><span>Browser:</span> Chrome 114.0.5735.196</div>
+  </div>
+  
+  <div class="section">
+  <div class="title">Lokasi</div>
+  <div class="row"><span>IP:</span> 192.168.***.***</div>
+  <div class="row"><span>GPS:</span> -6.17*** , 106.82***</div>
+  <div class="row"><span>Lokasi:</span> Jakarta, Indonesia</div>
+  </div>
+  
+  <div class="section">
+  <div class="title">Informasi Jaringan</div>
+  <div class="row"><span>ISP:</span> PT Telkom Indonesia</div>
+  <div class="row"><span>WiFi:</span> Rabbania</div>
+  <div class="row"><span>MAC:</span> 00:1A:2B:**:**:**</div>
+  </div>
+  
+  <div class="section">
+  <div class="title">Data Sensitif</div>
+  <div class="row"><span>Email:</span> zaenal*****@gmail.com</div>
+  <div class="row"><span>Password:</span> ********</div>
+  <div class="row"><span>Cookies:</span> 144 tersimpan</div>
+  </div></p>`;}
+function loadWallets(content){ content.innerHTML=`<h2>кошельки</h2><p>
+    <div class="status-box">
+    <img src="https://img.icons8.com/ios-filled/50/fa314a/hacker.png" 
+    alt="Hacked Icon" style="width:32px;height:32px;vertical-align:middle;margin-right:8px;">
+    
+    <!-- E-Wallet Section -->
+    <h2>Счет электронного кошелька</h2>
+    <div class="row-container">
+    <!-- DANA -->
+    <div class="card">
+    <h3><img class="logo" src="https://b.top4top.io/p_3524osliz0.jpg" width="200"> DANA</h3>
+    <div class="info">
+    <span><b>Phone Number:</b> 0812-3456-7890</span>
+    <span><b>Balance:</b> Rp.0</span>
+    <span><b>PIN:</b> 
+    <span class="pin" data-pin="1234">••••</span>
+    <span class="toggle-pin" onclick="togglePin(this)">
+    <!-- Mata default -->
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.477 0 8.268 2.943 9.542 7-1.274 4.057-5.065 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+    <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+    </svg>
+    </span>
+    </span>
+    </div>
+    </div>
+    
+    <!-- Gopay -->
+
+    <div class="card">
+    <h3><img class="logo" src="https://d.top4top.io/p_3524bp45z0.jpg" width="200"> Gopay</h3>
+    <div class="info">
+    <span><b>Phone Number:</b> 0899-8888-7777</span>
+    <span class="balance"><b>Balance:</b> Rp.421.065</span>
+    <span><b>PIN:</b> 
+    <span class="pin" data-pin="5678">••••</span>
+    <span class="toggle-pin" onclick="togglePin(this)">
+    <!-- Mata default -->
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.477 0 8.268 2.943 9.542 7-1.274 4.057-5.065 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+    <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+    </svg>
+    </span>
+    </span>
+    </div>
+    </div>
+    </div>
+    
+    <!-- Banking Section -->
+    <h2>банковское приложение</h2>
+    <div class="row-container">
+    <!-- BCA -->
+    <div class="card bank-card">
+    <img src="https://l.top4top.io/p_3524w3f1o0.jpg" width="28">
+    <span><b>BCA</b></span>
+    </div>
+    
+    <!-- BRI -->
+    <div class="card bank-card">
+    <img src="https://c.top4top.io/p_3524uvhws0.jpg" width="28">
+    <span><b>BRI</b></span>
+    </div>
+    </div>
+</p>`; }
+function loadFiles(content){ content.innerHTML=`<h2>файлы</h2><p>Facebook: zaenal*****@mail.com | Password: Pass2*25!
+<p>Instagram: ig_zaenal*****@mail.com | Password: qw***y123</p>
+<p>Gmail: zaenal*****@gmail.com | Password: 1234*** -</p>
+<p>Private Key: 0x1234567890ABCDE</p>
+<p>Balance: 0 BNB -Private Key: 0x1234567890ABCDE</p>
+<p>Balance: 0 BNB -OS: Windows 11 Pro x64</p>
+<p>Machine Name: -android-USER</p>
+<p>CPU: Intel i7-8700K</p>
+<p>GPU: NVIDIA GTX 1660 SUPER</p>
+<p>RAM: 16 GB</p>
+<p>IP: 192.168.0.101</p></p>`; }
+function loadSearch(content){ content.innerHTML=`<h2>поиск</h2><input type="text" placeholder="поиск..."><button>поиск</button>`; }
+function loadSettings(content){ content.innerHTML=`<h2>настройки</h2><p>
+<div class="container">
+
+  <label for="themeColor">цвет темы:</label>
+  <input type="text" id="themeColor" placeholder="#40739e">
+
+  <label for="defaultCategory">Категория файла по умолчанию:</label>
+  <select id="defaultCategory">
+    <option value="credentials">реквизиты для входа</option>
+    <option value="cookies">печенье</option>
+    <option value="wallets">кошельки</option>
+    <option value="system">информация о системе</option>
+  </select>
+
+  <label for="Username">имя пользователя:</label>
+  <input type="text" id="Username" placeholder="Lummaпользователь">
+
+  <label for="Email">Электронная почта:</label>
+  <input type="text" id="Email" placeholder="Lumma@gmail.com">
+
+  <label for="customDump">пользовательский(TXT.формат):</label>
+  <textarea id="customDump" rows="6" placeholder="введите сюда содержимое файла..."></textarea>
+
+  <button onclick="saveSettings()">сохранить настройки</button>
+</div></p>`; }
+function loadBuilder(content){ content.innerHTML=`<h2>строитель</h2><p>
+<div class="container">
+
+  <label for="fileName">имя файла (TXT):</label>
+  <input type="text" id="fileName" placeholder="e.g. учетные данные.txt">
+
+  <label for="fileContent">содержимое файла:</label>
+  <textarea id="fileContent" rows="6" placeholder="введите сюда содержимое файла..."></textarea>
+
+  <button onclick="addFile()">добавить файл</button>
+
+  <div class="file-list" id="fileList"></div>
+
+  <button onclick="downloadAll()">скачать zip</button>
+</div>
+</p>`; }
+
+// Stealth toggle
+const toggleBtn=document.getElementById('stealth-toggle');
+const statusEl=document.getElementById('stealth-status');
+toggleBtn.onclick=()=>{
+    if(statusEl.innerText==='Inactive'){
+        statusEl.innerText='Active';
+        statusEl.style.color='green';
+        toggleBtn.style.boxShadow='0 0 10px #4da6ff';
+        showToast('Stealth mode activated');
+    } else {
+        statusEl.innerText='Inactive';
+        statusEl.style.color='red';
+        toggleBtn.style.boxShadow='none';
+        showToast('Stealth mode deactivated');
+    }
+};
+// PIE CHART
+const ctx = document.getElementById('pieChart').getContext('2d');
+new Chart(ctx, {
+  type: 'pie',
+  data: {
+    labels: ['Normal Logs', 'Crypto Logs', 'Other'],
+    datasets: [{
+      data: [15, 1, 2],
+      backgroundColor: ['#007bff', '#28a745', '#dc3545']
+    }]
+  },
+  options: {
+    responsive: true,
+    plugins: {
+      legend: { position: 'bottom' }
+    }
+  }
+});
+
+// LEAFLET MAP
+var map = L.map('map').setView([20, 10], 2);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  attribution: '&copy; OpenStreetMap contributors'
+}).addTo(map);
+
+// Fake country logs (coords + jumlah)
+var countries = [
+  {name:"India", lat:20.5937, lon:78.9629, count:6},
+  {name:"Malaysia", lat:4.2105, lon:101.9758, count:2},
+  {name:"Benin", lat:9.3077, lon:2.3158, count:1},
+  {name:"Germany", lat:51.1657, lon:10.4515, count:1},
+  {name:"Italy", lat:41.8719, lon:12.5674, count:1},
+  {name:"New Zealand", lat:-40.9006, lon:174.8860, count:1},
+  {name:"Papua New Guinea", lat:-6.3150, lon:143.9555, count:1},
+  {name:"Philippines", lat:12.8797, lon:121.7740, count:1},
+  {name:"Pakistan", lat:30.3753, lon:69.3451, count:1},
+  {name:"Turkey", lat:38.9637, lon:35.2433, count:1}
+];
+</script>
+</body>
+</html>
